@@ -1,0 +1,13 @@
+# Each song's builds, which its `song.py` makes again: projects, rough mixes,
+# and exported tracks
+*.logicx
+*.wav
+*.aif
+# `Assets/` is source, kept whatever its files' types, e.g., `Template.logicx`
+!**/Assets/**
+
+# Library sounds fetched by `song.py`, and loops made from them
+Cache/
+
+__pycache__/
+.DS_Store

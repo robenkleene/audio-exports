@@ -11,3 +11,13 @@ Cache/
 
 __pycache__/
 .DS_Store
+
+# Ableton Live projects: what their song scripts make again (generated
+# assets, and each song's attempts, the sets and their exported audio), and
+# the Ableton Move sets they start from, which are large, so only their
+# notes and instructions are kept, including those in each song's folder
+**/assets/generated/
+**/assets/*.ablbundle
+**/exports/*/*
+!**/exports/*/assets/
+renders/
